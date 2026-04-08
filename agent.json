@@ -1,0 +1,50 @@
+{
+  "name": "orchestrator_agent",
+  "description": "A multi-agent productivity system that manages tasks, schedules, and notes. Routes requests to specialist sub-agents for task management, calendar scheduling, and note storage.",
+  "url": "https://orchestrator-agent-793771375548.us-central1.run.app",
+  "version": "1.0.0",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false
+  },
+  "defaultInputModes": ["text"],
+  "defaultOutputModes": ["text"],
+  "skills": [
+    {
+      "id": "task_management",
+      "name": "Task Management",
+      "description": "Create, list, update, complete, and delete tasks and to-dos.",
+      "tags": ["tasks", "todo", "productivity", "deadlines"],
+      "examples": [
+        "Add a task to review the Q2 report",
+        "Show my pending tasks",
+        "Mark buy groceries as done",
+        "Delete the meeting prep task"
+      ]
+    },
+    {
+      "id": "calendar_scheduling",
+      "name": "Calendar & Scheduling",
+      "description": "Schedule events, set reminders, check availability, and manage the calendar.",
+      "tags": ["calendar", "schedule", "meetings", "reminders", "events"],
+      "examples": [
+        "Schedule a team meeting tomorrow at 3pm",
+        "What's on my calendar today?",
+        "Set a reminder for the project deadline",
+        "Reschedule Friday's call to Monday"
+      ]
+    },
+    {
+      "id": "notes_management",
+      "name": "Notes & Information Storage",
+      "description": "Save, retrieve, search, and summarize notes and information snippets.",
+      "tags": ["notes", "knowledge", "memory", "search", "summarize"],
+      "examples": [
+        "Note: project budget is $50,000",
+        "What did I note about the Q2 plan?",
+        "Summarize all my notes about Project Alpha",
+        "Find my notes on the API design"
+      ]
+    }
+  ]
+}
